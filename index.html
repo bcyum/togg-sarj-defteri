@@ -317,7 +317,7 @@ function compute(list){
       if (o.dist > 0 && o.used > 0) {
         o.cons = o.used / o.dist * 100;
         // Gerçekçi olmayan değerleri işaretle: 35 üstü / 10 altı ya da bu şarjın verimi %100'ü aşıyorsa (yüzde hatalı girilmiş)
-        o.sus = o.cons > 35 || o.cons < 10 || (o.eff != null && o.eff > 1.0) || (p.kwh > 0 && (p.end - p.start) / 100 * CAP / p.kwh > 1.0);
+        o.sus = o.cons > 35 || o.cons < 10 || (o.eff != null && o.eff > 1.05) || (p.kwh > 0 && (p.end - p.start) / 100 * CAP / p.kwh > 1.05);
         const pAdded = (p.end - p.start) / 100 * CAP;
         if (pAdded > 0) o.cost = o.used * (p.tl / pAdded) / o.dist * 100;
       }
