@@ -319,6 +319,46 @@
       "kwh": 42.045,
       "tl": 504.12,
       "note": "WAT"
+    },
+    {
+      "id": "TAA2026003781507",
+      "date": "2026-12-20",
+      "start": null,
+      "end": null,
+      "odo": null,
+      "kwh": 17.657,
+      "tl": 211.55,
+      "note": "Trugo · TAA2026003781507"
+    },
+    {
+      "id": "EZE2026000543514",
+      "date": "2026-12-21",
+      "start": null,
+      "end": null,
+      "odo": null,
+      "kwh": 38.22,
+      "tl": 187.28,
+      "note": "Zeplin · EZE2026000543514"
+    },
+    {
+      "id": "EZE2026000544089",
+      "date": "2026-12-21",
+      "start": null,
+      "end": null,
+      "odo": null,
+      "kwh": 26.79,
+      "tl": 131.25,
+      "note": "Zeplin · EZE2026000544089"
+    },
+    {
+      "id": "EZE2026000550373",
+      "date": "2026-12-24",
+      "start": null,
+      "end": null,
+      "odo": null,
+      "kwh": 31.42,
+      "tl": 153.93,
+      "note": "Zeplin · EZE2026000550373"
     }
   ]
 }
